@@ -1,0 +1,51 @@
+Name,Parents Name,Contact Info,Email ID,Subjects,Attendance (%),Current Streak,Max Streak
+Aarav Sharma,Rajesh Sharma,9876543210,aarav.sharma@example.com,"Math, Physics, Chemistry (COP)",78,12,45
+Vihaan Singh,Amit Singh,9876543211,vihaan.singh@example.com,"English, History, Geography",95,45,60
+Aditi Verma,Sanjay Verma,9876543212,aditi.verma@example.com,"Biology, Chemistry, English (COP)",82,5,22
+Isha Patel,Gautam Patel,9876543213,isha.patel@example.com,"Math, Computer Science, Physics",99,80,80
+Rohan Gupta,Pramod Gupta,9876543214,rohan.gupta@example.com,"Economics, Accounts, Business Studies",88,14,30
+Priya Desai,Ramesh Desai,9876543215,priya.desai@example.com,"History, Political Science, Sociology (COP)",75,3,15
+Kabir Das,Arvind Das,9876543216,kabir.das@example.com,"Math, Physics, English",91,22,40
+Ananya Reddy,Venkat Reddy,9876543217,ananya.reddy@example.com,"Biology, Chemistry, Physics (COP)",68,2,10
+Dev Joshi,Manoj Joshi,9876543218,dev.joshi@example.com,"Math, Economics, Accounts",85,10,25
+Neha Kumar,Ravi Kumar,9876543219,neha.kumar@example.com,"English, History, Psychology",94,35,50
+Aryan Singh,Vikram Singh,9876543220,aryan.singh@example.com,"Computer Science, Math (COP), Physics",72,7,14
+Mira Kapoor,Anil Kapoor,9876543221,mira.kapoor@example.com,"Accounts, Business Studies, English",89,18,33
+Vivaan Shah,Kiran Shah,9876543222,vivaan.shah@example.com,"Physics, Chemistry, Biology",97,60,65
+Diya Mishra,Suresh Mishra,9876543223,diya.mishra@example.com,"Math, Economics, English (COP)",81,8,20
+Krishna Yadav,Ram Yadav,9876543224,krishna.yadav@example.com,"History, Geography, Political Science",86,15,28
+Saanvi Nair,Rajeev Nair,9876543225,saanvi.nair@example.com,"Biology, Chemistry (COP), English",79,6,18
+Arjun Rao,Madhav Rao,9876543226,arjun.rao@example.com,"Math, Computer Science, Economics",93,40,40
+Zara Khan,Tariq Khan,9876543227,zara.khan@example.com,"Business Studies, Accounts, English",96,50,55
+Rahul Mehta,Nitin Mehta,9876543228,rahul.mehta@example.com,"Physics, Chemistry, Math (COP)",70,4,12
+Sneha Iyer,Karthik Iyer,9876543229,sneha.iyer@example.com,"History, Sociology, Psychology",84,11,26
+Ayaan Chaudhari,Deepak Chaudhari,9876543230,ayaan.c@example.com,"Math, Physics, Computer Science",98,75,75
+Kriti Agarwal,Pankaj Agarwal,9876543231,kriti.agarwal@example.com,"Biology, English, Geography (COP)",77,9,21
+Rishi Bhatia,Sunil Bhatia,9876543232,rishi.bhatia@example.com,"Accounts, Economics, Math",87,16,32
+Avni Jain,Mukesh Jain,9876543233,avni.jain@example.com,"Political Science, History, English",92,30,48
+Ishaan Pillai,Vijay Pillai,9876543234,ishaan.pillai@example.com,"Physics (COP), Chemistry (COP), Math",65,1,8
+Tara Menon,Rakesh Menon,9876543235,tara.menon@example.com,"Computer Science, English, Economics",90,20,35
+Samar Rajput,Gaurav Rajput,9876543236,samar.rajput@example.com,"Biology, Physics, Chemistry",83,13,24
+Rhea Sengupta,Anand Sengupta,9876543237,rhea.sengupta@example.com,"History, Political Science, Sociology",95,42,50
+Nikhil Chawla,Subhash Chawla,9876543238,nikhil.chawla@example.com,"Math, Accounts (COP), Business Studies",74,5,16
+Meera Ahuja,Prakash Ahuja,9876543239,meera.ahuja@example.com,"English, Psychology, Geography",88,19,29
+Dhruv Pandey,Ajay Pandey,9876543240,dhruv.pandey@example.com,"Physics, Chemistry, Math",99,85,85
+Anika Bose,Sudeep Bose,9876543241,anika.bose@example.com,"Economics, Business Studies (COP), English",80,7,19
+Karan Thakur,Balram Thakur,9876543242,karan.thakur@example.com,"Computer Science, Math, Physics",91,25,38
+Myra Kaur,Harpreet Kaur,9876543243,myra.kaur@example.com,"History, Geography, Political Science",86,14,27
+Pranav Tiwari,Ashok Tiwari,9876543244,pranav.tiwari@example.com,"Biology (COP), Chemistry, Physics",71,3,11
+Sara Dsouza,John Dsouza,9876543245,sara.dsouza@example.com,"Accounts, Economics, English",94,36,45
+Yash Kulkarni,Milind Kulkarni,9876543246,yash.kulkarni@example.com,"Math, Physics, Chemistry",85,12,22
+Navya Garg,Sushil Garg,9876543247,navya.garg@example.com,"Sociology, Psychology, English (COP)",78,8,17
+Armaan Malik,Imran Malik,9876543248,armaan.malik@example.com,"Computer Science, Economics, Math",97,65,70
+Tanya Shetty,Praveen Shetty,9876543249,tanya.shetty@example.com,"Business Studies, Accounts, English",89,21,34
+Reyansh Dalal,Navin Dalal,9876543250,reyansh.dalal@example.com,"Physics (COP), Math (COP), Chemistry (COP)",60,0,5
+Kavya Rathi,Om Prakash Rathi,9876543251,kavya.rathi@example.com,"Biology, English, Psychology",92,28,42
+Omkar Deshmukh,Shivaji Deshmukh,9876543252,omkar.deshmukh@example.com,"Math, Computer Science, Physics",87,17,31
+Ira Bhattacharya,Ranjan Bhattacharya,9876543253,ira.bhatt@example.com,"History, Economics, Political Science",82,9,23
+Gaurav Soni,Rajendra Soni,9876543254,gaurav.soni@example.com,"Accounts, Business Studies, Math (COP)",76,4,14
+Anjali Chauhan,Mahendra Chauhan,9876543255,anjali.chauhan@example.com,"English, Sociology, Geography",95,44,52
+Shaurya Mistry,Paresh Mistry,9876543256,shaurya.mistry@example.com,"Physics, Chemistry, Biology",84,11,25
+Jiya Luthra,Kamal Luthra,9876543257,jiya.luthra@example.com,"Math, Economics, Computer Science (COP)",80,6,18
+Manav Bhasin,Niraj Bhasin,9876543258,manav.bhasin@example.com,"Accounts, English, Business Studies",90,24,36
+Siddhi Tambe,Vilas Tambe,9876543259,siddhi.tambe@example.com,"History, Psychology, Political Science",98,72,72
